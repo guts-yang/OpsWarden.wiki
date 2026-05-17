@@ -25,7 +25,10 @@ git add .                  # 全部 常用
 # 5. 提交（写清楚做了什么）
 git commit -m "feat: 添加工单系统前端页面"
 
-# 6. 推送到 GitHub
+# 6. 创建个人分支
+git checkout -b xxx  # 举例，应当改成自己的名字拼音首字母简写
+
+# 7. 推送到 GitHub
 git push origin main
 ```
 ---
