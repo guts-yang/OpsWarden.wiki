@@ -29,7 +29,7 @@ git commit -m "feat: 添加工单系统前端页面"
 git checkout -b xxx  # 举例，应当改成自己的名字拼音首字母简写
 
 # 7. 推送到 GitHub
-git push origin main
+git push origin xxx
 ```
 ---
 ## 多人协作 / 功能分支（推荐）
